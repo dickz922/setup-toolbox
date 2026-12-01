@@ -1,40 +1,40 @@
 {
-  "version": "v0.102.3101",
-  "notes": "# Release v0.102.3101.0\r\n\r\nThis hotfix release improves File Explorer thumbnail generation, fixes Mouse Without Borders pairing failures, and restores optional diagnostic event reporting. See the [v0.102.2933.0 release notes](https://github.com/microsoft/PowerToys/releases/tag/v0.102.2933.0) for the full list of changes in PowerToys v0.102.\r\n\r\n## Installer Hashes\r\n\r\n| Description | Filename | SHA256 |\r\n| --- | --- | --- |\r\n| Per user - x64 | [PowerToysUserSetup-0.102.3101.0-x64.exe][ptUserX64] | `4B4C49A31E8B7E6A36647CCD3033ACB0AD56C306595A9409E59865C3C27D1CF2` |\r\n| Per user - ARM64 | [PowerToysUserSetup-0.102.3101.0-arm64.exe][ptUserArm64] | `E80D5E784173101BBB4BD95EDE66CF1974C230CA81EBEB16FEBA25FDD5FFCE87` |\r\n| Machine wide - x64 | [PowerToysSetup-0.102.3101.0-x64.exe][ptMachineX64] | `F1D24A49346167322EB64A2458BD82810519920D1DA4C0AEB1788E54C345D142` |\r\n| Machine wide - ARM64 | [PowerToysSetup-0.102.3101.0-arm64.exe][ptMachineArm64] | `65663AFB8FA77B4DB257BC9494F66AC91A2B063AE0BFE2CD85E9DE958C92EE8B` |\r\n\r\n## Highlights\r\n\r\nThis patch addresses three areas since the previous stable release.\r\n\r\n### File Explorer\r\n\r\n- Improved handling of stalled thumbnail renderers, isolated concurrent SVG requests, and preserved supported SVG formatting and UTF-8 STL names, in [#49950](https://github.com/microsoft/PowerToys/pull/49950).\r\n\r\n### General\r\n\r\n- Updated telemetry to version 2.0.5 and restored optional diagnostic event reporting from native and managed components, without changing diagnostic-data preferences, in [#51896](https://github.com/microsoft/PowerToys/pull/51896) and [#51940](https://github.com/microsoft/PowerToys/pull/51940).\r\n\r\n### Mouse Without Borders\r\n\r\n- Fixed Mouse Without Borders pairing failures that could show an untrusted-signature error in signed PowerToys builds, in [#51789](https://github.com/microsoft/PowerToys/pull/51789) by [@mvanhorn](https://github.com/mvanhorn).\r\n\r\n[ptUserX64]: https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysUserSetup-0.102.3101.0-x64.exe\r\n[ptUserArm64]: https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysUserSetup-0.102.3101.0-arm64.exe\r\n[ptMachineX64]: https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysSetup-0.102.3101.0-x64.exe\r\n[ptMachineArm64]: https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysSetup-0.102.3101.0-arm64.exe\r\n",
-  "source_url": "https://github.com/microsoft/PowerToys/releases/tag/v0.102.3101",
-  "published_at": "2026-11-06T09:54:30Z",
+  "version": "v0.102.3290",
+  "notes": "This patch improves upgrade reliability, fixes Mouse Without Borders IP mapping and clipboard file handling, and makes generated diagnostic reports safer to share. See the [v0.102.2933.0 release notes](https://github.com/microsoft/PowerToys/releases/tag/v0.102.2933.0) for the full list of changes in PowerToys v0.102.\r\n\r\n## Installer Hashes\r\n\r\n| Description | Filename | SHA256 |\r\n| --- | --- | --- |\r\n| Per user - x64 | [PowerToysUserSetup-0.102.3290.0-x64.exe](https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysUserSetup-0.102.3290.0-x64.exe) | `5B65A6711D21B3AD6B44D84FE7944E1B9CD605D95F4C1533049465D31431884F` |\r\n| Per user - ARM64 | [PowerToysUserSetup-0.102.3290.0-arm64.exe](https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysUserSetup-0.102.3290.0-arm64.exe) | `BA50050D5B34BA86E5902DEBB76B7E536DE8703D76656036AF813A3ED859DDCF` |\r\n| Machine wide - x64 | [PowerToysSetup-0.102.3290.0-x64.exe](https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysSetup-0.102.3290.0-x64.exe) | `7EC1E8A10B32F663CB665EEE0ECACEBEFAD06E45EC332AD77846E67DD298AC28` |\r\n| Machine wide - ARM64 | [PowerToysSetup-0.102.3290.0-arm64.exe](https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysSetup-0.102.3290.0-arm64.exe) | `540DACDDC4C3CA21244798F3B8EFB3D12B00F52520FC6F178EAFCED48D92E3CE` |\r\n\r\n## Highlights\r\n\r\n### Advanced Paste\r\n\r\n- Shows an AI compliance notice when Paste with AI is enabled, in [#52055](https://github.com/microsoft/PowerToys/pull/52055)\r\n\r\n### Installer\r\n\r\n- Fixes an upgrade issue that could leave a mix of old and new files, while keeping the installer size savings from Smart Cabbing, in [#52038](https://github.com/microsoft/PowerToys/pull/52038).\r\n\r\n### Mouse Without Borders\r\n\r\n- Applies administrator-configured IP mappings even when there are no user-defined mappings, in [#51127](https://github.com/microsoft/PowerToys/pull/51127). Thanks, [@rarepops](https://github.com/rarepops)!\r\n- Rejects network paths in clipboard and drag-and-drop file handoffs while retaining support for local files, in [#48904](https://github.com/microsoft/PowerToys/pull/48904).\r\n\r\n### Diagnostics\r\n\r\n- Masks sensitive settings and identifiers in generated diagnostic reports without changing the original files, in [#52242](https://github.com/microsoft/PowerToys/pull/52242).\r\n\r\n",
+  "source_url": "https://github.com/microsoft/PowerToys/releases/tag/v0.102.3290",
+  "published_at": "2026-12-01T04:59:17Z",
   "prerelease": false,
   "downloads": [
     {
-      "name": "GroupPolicyObjectFiles-0.102.3101.0.zip",
-      "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/GroupPolicyObjectFiles-0.102.3101.0.zip"
+      "name": "GroupPolicyObjectFiles-0.102.3290.0.zip",
+      "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/GroupPolicyObjectFiles-0.102.3290.0.zip"
     },
     {
-      "name": "PowerToysSetup-0.102.3101.0-arm64.exe",
-      "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysSetup-0.102.3101.0-arm64.exe"
+      "name": "PowerToysSetup-0.102.3290.0-arm64.exe",
+      "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysSetup-0.102.3290.0-arm64.exe"
     },
     {
-      "name": "PowerToysSetup-0.102.3101.0-x64.exe",
-      "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysSetup-0.102.3101.0-x64.exe"
+      "name": "PowerToysSetup-0.102.3290.0-x64.exe",
+      "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysSetup-0.102.3290.0-x64.exe"
     },
     {
-      "name": "PowerToysUserSetup-0.102.3101.0-arm64.exe",
-      "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysUserSetup-0.102.3101.0-arm64.exe"
+      "name": "PowerToysUserSetup-0.102.3290.0-arm64.exe",
+      "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysUserSetup-0.102.3290.0-arm64.exe"
     },
     {
-      "name": "PowerToysUserSetup-0.102.3101.0-x64.exe",
-      "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysUserSetup-0.102.3101.0-x64.exe"
+      "name": "PowerToysUserSetup-0.102.3290.0-x64.exe",
+      "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysUserSetup-0.102.3290.0-x64.exe"
     },
     {
       "name": "symbols-arm64.zip",
-      "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/symbols-arm64.zip"
+      "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/symbols-arm64.zip"
     },
     {
       "name": "symbols-x64.zip",
-      "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/symbols-x64.zip"
+      "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/symbols-x64.zip"
     }
   ],
-  "checked_at": "2026-11-30T09:50:14+00:00",
-  "last_attempt": "2026-11-30T09:50:14+00:00",
+  "checked_at": "2026-12-01T17:22:01+00:00",
+  "last_attempt": "2026-12-01T17:22:01+00:00",
   "error": null
 }
