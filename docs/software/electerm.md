@@ -9,8 +9,8 @@
 - 官网：<https://github.com/electerm/electerm>
 - 版本：v6.0.6
 - 状态：正常
-- 最近成功检查（UTC）：2026-12-02T22:42:13+00:00
-- 最近尝试（UTC）：2026-12-02T22:42:13+00:00
+- 最近成功检查（UTC）：2026-12-04T01:58:30+00:00
+- 最近尝试（UTC）：2026-12-04T01:58:30+00:00
 - 上游发布时间：2026-12-01T22:35:02Z
 
 上游发布/下载页：<https://github.com/electerm/electerm/releases/tag/v6.0.6>
@@ -27,12 +27,14 @@
 - [electerm-6.0.6-linux-arm64-legacy.AppImage](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-arm64-legacy.AppImage)
 - [electerm-6.0.6-linux-arm64-legacy.deb](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-arm64-legacy.deb)
 - [electerm-6.0.6-linux-arm64-legacy.tar.gz](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-arm64-legacy.tar.gz)
+- [electerm-6.0.6-linux-arm64.AppImage](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-arm64.AppImage)
 - [electerm-6.0.6-linux-arm64.deb](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-arm64.deb)
 - [electerm-6.0.6-linux-arm64.tar.gz](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-arm64.tar.gz)
 - [electerm-6.0.6-linux-armv7l-legacy.AppImage](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-armv7l-legacy.AppImage)
 - [electerm-6.0.6-linux-armv7l-legacy.deb](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-armv7l-legacy.deb)
 - [electerm-6.0.6-linux-armv7l-legacy.rpm](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-armv7l-legacy.rpm)
 - [electerm-6.0.6-linux-armv7l-legacy.tar.gz](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-armv7l-legacy.tar.gz)
+- [electerm-6.0.6-linux-armv7l.AppImage](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-armv7l.AppImage)
 - [electerm-6.0.6-linux-armv7l.deb](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-armv7l.deb)
 - [electerm-6.0.6-linux-armv7l.rpm](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-armv7l.rpm)
 - [electerm-6.0.6-linux-armv7l.tar.gz](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-armv7l.tar.gz)
