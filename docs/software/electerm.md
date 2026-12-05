@@ -7,69 +7,69 @@
 - 分类：终端与远程连接
 - 平台：Windows / macOS / Linux
 - 官网：<https://github.com/electerm/electerm>
-- 版本：v6.0.6
+- 版本：v6.2.8
 - 状态：正常
-- 最近成功检查（UTC）：2026-12-04T01:58:30+00:00
-- 最近尝试（UTC）：2026-12-04T01:58:30+00:00
-- 上游发布时间：2026-12-01T22:35:02Z
+- 最近成功检查（UTC）：2026-12-05T08:59:48+00:00
+- 最近尝试（UTC）：2026-12-05T08:59:48+00:00
+- 上游发布时间：2026-12-04T09:42:42Z
 
-上游发布/下载页：<https://github.com/electerm/electerm/releases/tag/v6.0.6>
+上游发布/下载页：<https://github.com/electerm/electerm/releases/tag/v6.2.8>
 
 ## 官方下载
 
 按文件名核对系统、架构和安装类型，下载前核对上游签名或校验值。
 
-- [electerm-6.0.6-linux-aarch64-legacy.rpm](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-aarch64-legacy.rpm)
-- [electerm-6.0.6-linux-aarch64.rpm](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-aarch64.rpm)
-- [electerm-6.0.6-linux-amd64-legacy.deb](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-amd64-legacy.deb)
-- [electerm-6.0.6-linux-amd64.deb](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-amd64.deb)
-- [electerm-6.0.6-linux-amd64.snap](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-amd64.snap)
-- [electerm-6.0.6-linux-arm64-legacy.AppImage](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-arm64-legacy.AppImage)
-- [electerm-6.0.6-linux-arm64-legacy.deb](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-arm64-legacy.deb)
-- [electerm-6.0.6-linux-arm64-legacy.tar.gz](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-arm64-legacy.tar.gz)
-- [electerm-6.0.6-linux-arm64.AppImage](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-arm64.AppImage)
-- [electerm-6.0.6-linux-arm64.deb](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-arm64.deb)
-- [electerm-6.0.6-linux-arm64.tar.gz](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-arm64.tar.gz)
-- [electerm-6.0.6-linux-armv7l-legacy.AppImage](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-armv7l-legacy.AppImage)
-- [electerm-6.0.6-linux-armv7l-legacy.deb](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-armv7l-legacy.deb)
-- [electerm-6.0.6-linux-armv7l-legacy.rpm](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-armv7l-legacy.rpm)
-- [electerm-6.0.6-linux-armv7l-legacy.tar.gz](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-armv7l-legacy.tar.gz)
-- [electerm-6.0.6-linux-armv7l.AppImage](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-armv7l.AppImage)
-- [electerm-6.0.6-linux-armv7l.deb](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-armv7l.deb)
-- [electerm-6.0.6-linux-armv7l.rpm](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-armv7l.rpm)
-- [electerm-6.0.6-linux-armv7l.tar.gz](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-armv7l.tar.gz)
-- [electerm-6.0.6-linux-loong64-legacy.deb](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-loong64-legacy.deb)
-- [electerm-6.0.6-linux-loong64-legacy.tar.gz](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-loong64-legacy.tar.gz)
-- [electerm-6.0.6-linux-loong64.deb](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-loong64.deb)
-- [electerm-6.0.6-linux-loong64.tar.gz](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-loong64.tar.gz)
-- [electerm-6.0.6-linux-loongarch64-legacy.deb](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-loongarch64-legacy.deb)
-- [electerm-6.0.6-linux-loongarch64.deb](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-loongarch64.deb)
-- [electerm-6.0.6-linux-ppc64el.deb](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-ppc64el.deb)
-- [electerm-6.0.6-linux-ppc64le.tar.gz](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-ppc64le.tar.gz)
-- [electerm-6.0.6-linux-riscv64.deb](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-riscv64.deb)
-- [electerm-6.0.6-linux-riscv64.tar.gz](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-riscv64.tar.gz)
-- [electerm-6.0.6-linux-x64-legacy.tar.gz](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-x64-legacy.tar.gz)
-- [electerm-6.0.6-linux-x64.tar.gz](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-x64.tar.gz)
-- [electerm-6.0.6-linux-x86_64-legacy.AppImage](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-x86_64-legacy.AppImage)
-- [electerm-6.0.6-linux-x86_64-legacy.rpm](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-x86_64-legacy.rpm)
-- [electerm-6.0.6-linux-x86_64.AppImage](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-x86_64.AppImage)
-- [electerm-6.0.6-linux-x86_64.rpm](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-x86_64.rpm)
-- [electerm-6.0.6-mac-arm64.dmg](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-mac-arm64.dmg)
-- [electerm-6.0.6-mac-arm64.dmg.blockmap](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-mac-arm64.dmg.blockmap)
-- [electerm-6.0.6-mac-x64.dmg](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-mac-x64.dmg)
-- [electerm-6.0.6-mac-x64.dmg.blockmap](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-mac-x64.dmg.blockmap)
-- [electerm-6.0.6-mac10-x64.dmg](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-mac10-x64.dmg)
-- [electerm-6.0.6-mac10-x64.dmg.blockmap](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-mac10-x64.dmg.blockmap)
-- [electerm-6.0.6-win-arm64-installer.exe](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-win-arm64-installer.exe)
-- [electerm-6.0.6-win-arm64-installer.exe.blockmap](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-win-arm64-installer.exe.blockmap)
-- [electerm-6.0.6-win-arm64.tar.gz](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-win-arm64.tar.gz)
-- [electerm-6.0.6-win-x64-installer.exe](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-win-x64-installer.exe)
-- [electerm-6.0.6-win-x64-installer.exe.blockmap](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-win-x64-installer.exe.blockmap)
-- [electerm-6.0.6-win-x64-loose.tar.gz](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-win-x64-loose.tar.gz)
-- [electerm-6.0.6-win-x64-portable.tar.gz](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-win-x64-portable.tar.gz)
-- [electerm-6.0.6-win-x64.appx](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-win-x64.appx)
-- [electerm-6.0.6-win-x64.tar.gz](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-win-x64.tar.gz)
-- [electerm-6.0.6-win7.tar.gz](https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-win7.tar.gz)
+- [electerm-6.2.8-linux-aarch64-legacy.rpm](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-aarch64-legacy.rpm)
+- [electerm-6.2.8-linux-aarch64.rpm](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-aarch64.rpm)
+- [electerm-6.2.8-linux-amd64-legacy.deb](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-amd64-legacy.deb)
+- [electerm-6.2.8-linux-amd64.deb](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-amd64.deb)
+- [electerm-6.2.8-linux-amd64.snap](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-amd64.snap)
+- [electerm-6.2.8-linux-arm64-legacy.AppImage](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-arm64-legacy.AppImage)
+- [electerm-6.2.8-linux-arm64-legacy.deb](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-arm64-legacy.deb)
+- [electerm-6.2.8-linux-arm64-legacy.tar.gz](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-arm64-legacy.tar.gz)
+- [electerm-6.2.8-linux-arm64.AppImage](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-arm64.AppImage)
+- [electerm-6.2.8-linux-arm64.deb](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-arm64.deb)
+- [electerm-6.2.8-linux-arm64.tar.gz](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-arm64.tar.gz)
+- [electerm-6.2.8-linux-armv7l-legacy.AppImage](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-armv7l-legacy.AppImage)
+- [electerm-6.2.8-linux-armv7l-legacy.deb](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-armv7l-legacy.deb)
+- [electerm-6.2.8-linux-armv7l-legacy.rpm](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-armv7l-legacy.rpm)
+- [electerm-6.2.8-linux-armv7l-legacy.tar.gz](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-armv7l-legacy.tar.gz)
+- [electerm-6.2.8-linux-armv7l.AppImage](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-armv7l.AppImage)
+- [electerm-6.2.8-linux-armv7l.deb](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-armv7l.deb)
+- [electerm-6.2.8-linux-armv7l.rpm](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-armv7l.rpm)
+- [electerm-6.2.8-linux-armv7l.tar.gz](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-armv7l.tar.gz)
+- [electerm-6.2.8-linux-loong64-legacy.deb](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-loong64-legacy.deb)
+- [electerm-6.2.8-linux-loong64-legacy.tar.gz](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-loong64-legacy.tar.gz)
+- [electerm-6.2.8-linux-loong64.deb](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-loong64.deb)
+- [electerm-6.2.8-linux-loong64.tar.gz](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-loong64.tar.gz)
+- [electerm-6.2.8-linux-loongarch64-legacy.deb](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-loongarch64-legacy.deb)
+- [electerm-6.2.8-linux-loongarch64.deb](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-loongarch64.deb)
+- [electerm-6.2.8-linux-ppc64el.deb](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-ppc64el.deb)
+- [electerm-6.2.8-linux-ppc64le.tar.gz](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-ppc64le.tar.gz)
+- [electerm-6.2.8-linux-riscv64.deb](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-riscv64.deb)
+- [electerm-6.2.8-linux-riscv64.tar.gz](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-riscv64.tar.gz)
+- [electerm-6.2.8-linux-x64-legacy.tar.gz](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-x64-legacy.tar.gz)
+- [electerm-6.2.8-linux-x64.tar.gz](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-x64.tar.gz)
+- [electerm-6.2.8-linux-x86_64-legacy.AppImage](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-x86_64-legacy.AppImage)
+- [electerm-6.2.8-linux-x86_64-legacy.rpm](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-x86_64-legacy.rpm)
+- [electerm-6.2.8-linux-x86_64.AppImage](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-x86_64.AppImage)
+- [electerm-6.2.8-linux-x86_64.rpm](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-x86_64.rpm)
+- [electerm-6.2.8-mac-arm64.dmg](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-mac-arm64.dmg)
+- [electerm-6.2.8-mac-arm64.dmg.blockmap](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-mac-arm64.dmg.blockmap)
+- [electerm-6.2.8-mac-x64.dmg](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-mac-x64.dmg)
+- [electerm-6.2.8-mac-x64.dmg.blockmap](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-mac-x64.dmg.blockmap)
+- [electerm-6.2.8-mac10-x64.dmg](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-mac10-x64.dmg)
+- [electerm-6.2.8-mac10-x64.dmg.blockmap](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-mac10-x64.dmg.blockmap)
+- [electerm-6.2.8-win-arm64-installer.exe](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-win-arm64-installer.exe)
+- [electerm-6.2.8-win-arm64-installer.exe.blockmap](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-win-arm64-installer.exe.blockmap)
+- [electerm-6.2.8-win-arm64.tar.gz](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-win-arm64.tar.gz)
+- [electerm-6.2.8-win-x64-installer.exe](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-win-x64-installer.exe)
+- [electerm-6.2.8-win-x64-installer.exe.blockmap](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-win-x64-installer.exe.blockmap)
+- [electerm-6.2.8-win-x64-loose.tar.gz](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-win-x64-loose.tar.gz)
+- [electerm-6.2.8-win-x64-portable.tar.gz](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-win-x64-portable.tar.gz)
+- [electerm-6.2.8-win-x64.appx](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-win-x64.appx)
+- [electerm-6.2.8-win-x64.tar.gz](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-win-x64.tar.gz)
+- [electerm-6.2.8-win7.tar.gz](https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-win7.tar.gz)
 
 ## 上游更新说明（原文）
 
@@ -78,52 +78,53 @@
 ```text
 ### Major updates
 
-- Uses IPC instead of WebSocket for internal communication, avoid close laptop break the connection issue
-- AI Agent Mode: manual and automatic approvals, the agent can create themes and quick commands, and discover and update application settings (#4851)
-- AI chat: multiple saved configurations (#4873), image attachments, and retries when switching models
-- MCP: Start the desktop app with `--mcp` or `--mcp-config-file` to enable MCP
-- UI: improve UI/UX in many areas
-- SSH: support set algorithm preferences in advanced bookmark options to support old devices
+- Settings redesign: More organized and user-friendly layout for settings pages with improved navigation and clear sections, support search and edit with JSON editor
+- SSH: open a new tab on the same connection(tab context menu), no need enter MFA again
+- Add Alt+1–9 shortcuts to switch tabs
 
 ### New features/UI/Updates
 
-- Reworked SFTP browsing: recent folders and selections are remembered, and remote file timestamps are shown in local time
-- SSH bookmarks can disable remote monitoring(some old devices do not support)
-- Terminal: pause output when a command produces a lot of text, toggle keyword highlighting per session, and access per-session input settings from the toolbar
+- Terminal: add a setting to preserve scrollback when the screen is cleared
+- AI agent: support editing bookmarks(for example, batch editing bookmarks)
+- MCP: reuse the saved server API key on autorun
+- Use Electron's native system locale across desktop platforms, so the app language follows the OS
+- Support Ukrainian language by @ArtikTheOnlyOne (#4897)
 
 ### Bug fixes
 
-- Fix terminal log folder validation on Windows (#4880)
-- Fix browser-encoded options in quick connect links
-- Fix idle prompt detection for background task monitoring so path following works correctly
-- Fix MCP widget shutdown when SSE clients are connected
-- Fix mobile first-letter auto-capitalization in text inputs on touch devices (#4863)
+- Fix Windows upgrade failure (#4883)
+- Fix maximized window state not restored on startup on Windows
+- Fix shortcut recording and quick command dispatch
+- Fix SSH agent identity selection and stale bookmark credentials
+- Fix failed shell integration marked as injected on suppression timeout
+- Fix stale UI chunks when switching between electerm builds(avoid error import chunks issue)
 
 -----
 
 ### 重大更新
 
-- 内部通信改用 IPC 替代 WebSocket，避免合上笔记本后连接中断的问题
-- AI Agent 模式：支持手动和自动审批；可创建主题和快捷命令；可发现并修改应用设置 (#4851)
-- AI 聊天：可保存多套配置 (#4873)，支持图片附件和切换模型时重试
-- MCP: 桌面版启动时可通过 `--mcp` 或 `--mcp-config-file` 参数启用 MCP
-- 界面：多方面改进界面和用户体验
-- SSH：在书签高级选项中支持设置算法偏好，以兼容旧设备
+- 设置界面重构：设置页面布局更清晰、更易用，改进导航和分区，支持搜索和 JSON 编辑器编辑
+- SSH：支持在同一连接上打开新标签页（标签页右键菜单），无需再次输入 MFA
+- 新增 Alt+1–9 快捷键切换标签页
 
 ### 新功能/界面/更新
 
-- 重新设计 SFTP 浏览：记住最近访问的目录和选中项；远程文件时间按本地时间显示
-- SSH 书签可关闭远程监控（部分旧设备不支持）
-- 终端：输出过多时可暂停显示；支持按会话开关关键词高亮；工具栏新增按会话输入设置
+- 终端：新增清屏时保留滚动历史的设置
+- AI Agent：支持编辑书签(比如批量编辑书签)
+- MCP：自动运行时复用已保存的服务器 API 密钥
+- 桌面全平台改用 Electron 原生系统语言检测，界面语言跟随系统
+- 支持乌克兰语 by @ArtikTheOnlyOne (#4897)
 
 ### 问题修复
 
-- 修复 Windows 上终端日志目录校验问题 (#4880)
-- 修复快速连接链接中经过浏览器编码的参数
-- 修复后台任务监控时的空闲提示符识别，确保路径跟随正常
-- 修复 SSE 客户端未断开时 MCP 组件无法关闭的问题
-- 修复触屏设备上输入框首字母自动大写的问题 (#4863)
+- 修复 Windows 升级失败的问题 (#4883)
+- 修复 Windows 上启动时未恢复最大化窗口状态的问题
+- 修复快捷键录制和快捷命令分发的问题
+- 修复 SSH agent 身份选择和书签凭据过期的问题
+- 修复 shell 集成在抑制超时失败时仍被标记为已注入的问题
+- 修复切换 electerm 构建版本后界面资源过期导致的问题（避免加载 chunks 出错）
 
 -------
+
 Download下载: [https://electerm.org](https://electerm.org)
 ```
