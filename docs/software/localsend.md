@@ -9,8 +9,8 @@
 - 官网：<https://localsend.org/>
 - 版本：v1.19.1
 - 状态：正常
-- 最近成功检查（UTC）：2026-12-12T15:34:28+00:00
-- 最近尝试（UTC）：2026-12-12T15:34:28+00:00
+- 最近成功检查（UTC）：2026-12-13T14:25:03+00:00
+- 最近尝试（UTC）：2026-12-13T14:25:03+00:00
 - 上游发布时间：2026-12-12T13:22:09Z
 
 上游发布/下载页：<https://github.com/localsend/localsend/releases/tag/v1.19.1>
@@ -63,6 +63,4 @@ Contains crucial bug fixes and QoL changes for Android TV.
 - fix(linux): drag and drop from Dolphin and other portal-based file managers adds no files (@mehmetbahadirgungor)
 
 [Full Changelog](https://github.com/localsend/localsend/blob/main/app/assets/CHANGELOG.md)
-
-Windows binaries are signed according to the [Code signing policy](https://github.com/localsend/localsend/blob/main/CODE_SIGNING.md).
 ```
