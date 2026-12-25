@@ -9,8 +9,8 @@
 - 官网：<https://learn.microsoft.com/windows/powertoys/>
 - 版本：v0.103.3551
 - 状态：正常
-- 最近成功检查（UTC）：2026-12-24T07:23:22+00:00
-- 最近尝试（UTC）：2026-12-24T07:23:22+00:00
+- 最近成功检查（UTC）：2026-12-25T07:38:51+00:00
+- 最近尝试（UTC）：2026-12-25T07:38:51+00:00
 - 上游发布时间：2026-12-22T08:01:18Z
 
 上游发布/下载页：<https://github.com/microsoft/PowerToys/releases/tag/v0.103.3551>
@@ -372,9 +372,6 @@ We're always happy to get your feedback and contributions, whether it's a bug re
 
 ### Development
 
-<details>
-<summary>Build, testing, extension SDK, and repository changes</summary>
-
 - Moved the managed product toolchain to .NET 11 and updated SDK selection and MSIX packaging, while keeping fuzz targets on .NET 10 for OneFuzz compatibility in [#51781](https://github.com/microsoft/PowerToys/pull/51781), [#52054](https://github.com/microsoft/PowerToys/pull/52054), [#52072](https://github.com/microsoft/PowerToys/pull/52072), [#52326](https://github.com/microsoft/PowerToys/pull/52326), and [#52536](https://github.com/microsoft/PowerToys/pull/52536) by [@snickler](https://github.com/snickler).
 - Expanded the Command Palette SDK with asynchronous and incremental fallback results, and restored generated COM wrappers for extensions running without dynamic code in [#51786](https://github.com/microsoft/PowerToys/pull/51786) and [#52610](https://github.com/microsoft/PowerToys/pull/52610) by [@jiripolasek](https://github.com/jiripolasek).
 - Expanded automated coverage for Shortcut Guide, Command Palette, Window Hopper, Grab and Move, Awake, onboarding, Power Display, Text Extractor, and Environment Variables in [#49953](https://github.com/microsoft/PowerToys/pull/49953), [#50947](https://github.com/microsoft/PowerToys/pull/50947), [#51552](https://github.com/microsoft/PowerToys/pull/51552), [#51634](https://github.com/microsoft/PowerToys/pull/51634), [#51814](https://github.com/microsoft/PowerToys/pull/51814), [#51815](https://github.com/microsoft/PowerToys/pull/51815), [#51855](https://github.com/microsoft/PowerToys/pull/51855), [#51933](https://github.com/microsoft/PowerToys/pull/51933), and [#52365](https://github.com/microsoft/PowerToys/pull/52365) by [@jiripolasek](https://github.com/jiripolasek) and [@noraa-junker](https://github.com/noraa-junker).
@@ -400,6 +397,4 @@ We're always happy to get your feedback and contributions, whether it's a bug re
 - Removed obsolete Advanced Paste standalone-package versioning and restored native DLL version metadata, aligning official build outputs with the PowerToys version in [#52691](https://github.com/microsoft/PowerToys/pull/52691).
 - Updated the README banner for 0.103 in [#52910](https://github.com/microsoft/PowerToys/pull/52910), then restored the previous banner in [#52920](https://github.com/microsoft/PowerToys/pull/52920).
 - Updated CI toolset detection to match the installed MSVC major/minor version and handle two-part directory names in [#53003](https://github.com/microsoft/PowerToys/pull/53003).
-
-</details>
 ````
