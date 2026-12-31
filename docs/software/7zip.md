@@ -7,10 +7,10 @@
 - 分类：压缩与文件
 - 平台：Windows
 - 官网：<https://www.7-zip.org/>
-- 版本：26.06
+- 版本：26.07
 - 状态：正常
-- 最近成功检查（UTC）：2026-12-30T07:52:32+00:00
-- 最近尝试（UTC）：2026-12-30T07:52:32+00:00
+- 最近成功检查（UTC）：2026-12-31T07:55:47+00:00
+- 最近尝试（UTC）：2026-12-31T07:55:47+00:00
 - 上游发布时间：上游未提供
 
 上游发布/下载页：<https://www.7-zip.org/>
@@ -19,7 +19,7 @@
 
 按文件名核对系统、架构和安装类型，下载前核对上游签名或校验值。
 
-- [7z2606-x64.exe](https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe)
+- [7z2607-x64.exe](https://github.com/ip7z/7zip/releases/download/26.07/7z2607-x64.exe)
 
 ## 上游更新说明（原文）
 
@@ -28,6 +28,12 @@
 ```text
 HISTORY of the 7-Zip
 --------------------
+
+26.07          2026-12-29
+-------------------------
+- Improved support for ISO, CRAMFS and CPIO archives.
+- Some bugs and vulnerabilities were fixed.
+
 
 26.06          2026-11-06
 -------------------------
